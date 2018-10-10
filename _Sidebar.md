@@ -1,2 +1,3 @@
-* Component API
-  * [QrcodeReader](QrcodeReader-API)
+# Component API
+
+* [QrcodeReader](QrcodeReader-API)
