@@ -1,1 +1,1 @@
-### The wiki is not ready yet. Please refer to the README instead.
+Check out the sidebar ---->
