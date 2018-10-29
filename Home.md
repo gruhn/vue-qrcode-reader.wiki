@@ -1,1 +1,1 @@
-Welcome to the vue-qrcode-reader wiki!
+### The wiki is not ready yet. Please refer to the README instead.
