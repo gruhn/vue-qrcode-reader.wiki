@@ -99,7 +99,7 @@ methods: {
 * **Input Type:** `Boolean`
 * **Default:** `false`
 
-With the `paused` prop you can prevent further `decode` propagation. Functions passed via `track` are also stopped being called. Useful for example if you want to validate results one at a time.
+With the `paused` prop you can prevent further `decode` and `detect` propagation. Functions passed via `track` are also not called anymore. Useful for example if you want to validate results one at a time.
 
 > When the component is paused the camera stream freezes but is actually still running in the background. The browser will tell you that the camera is still in use. If you want to kill the stream completely you can pass `false` to the `camera` prop.
 
